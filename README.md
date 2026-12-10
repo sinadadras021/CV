@@ -20,8 +20,8 @@ remote sensing and deep learning for environmental systems.
 
 ## Profiles and contact
 
-[Google Scholar](https://scholar.google.com/citations?user=gcYxrY8AAAAJ) آ·
-[ORCID](https://orcid.org/0009-0000-6208-9600) آ·
-[LinkedIn](https://www.linkedin.com/in/sina-dadras-86148a2a2/) آ·
+[Google Scholar](https://scholar.google.com/citations?user=gcYxrY8AAAAJ) ·
+[ORCID](https://orcid.org/0009-0000-6208-9600) ·
+[LinkedIn](https://www.linkedin.com/in/sina-dadras-86148a2a2/) ·
 [Email](mailto:sinadadras021@gmail.com)
 
